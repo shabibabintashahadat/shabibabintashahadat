@@ -1,1 +1,66 @@
 
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="520" viewBox="0 0 420 520">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#101827"/>
+      <stop offset="100%" stop-color="#1E3A5F"/>
+    </linearGradient>
+    <linearGradient id="art" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="50%" stop-color="#C4B5FD"/>
+      <stop offset="100%" stop-color="#38BDF8"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="420" height="520" rx="18" fill="url(#bg)"/>
+  <circle cx="210" cy="225" r="165" fill="none" stroke="#38BDF8" opacity=".2" stroke-dasharray="4 9"/>
+  <circle cx="210" cy="225" r="140" fill="#38BDF8" opacity=".04"/>
+
+  <!-- Abstract female side-profile silhouette -->
+  <path d="M230 65 C150 65 112 120 120 195
+    C123 225 140 250 160 270
+    L155 310
+    C120 325 80 350 65 390
+    L48 455 L370 455 L345 385
+    C325 350 285 330 250 310
+    L250 270 C275 245 290 220 285 190
+    L310 205 L285 170
+    C280 100 260 65 230 65Z"
+    fill="#111D2B" stroke="url(#art)" stroke-width="2.5"/>
+
+  <!-- Code texture -->
+  <g font-family="monospace" font-size="10" fill="#38BDF8" opacity=".8">
+    <text x="65" y="115">01001001 101010</text>
+    <text x="65" y="135">AI / MACHINE LEARNING</text>
+    <text x="65" y="155">00110101 010101</text>
+    <text x="65" y="175">COMPUTER VISION</text>
+    <text x="65" y="195">01010110 110010</text>
+    <text x="65" y="215">DATA &amp; RESEARCH</text>
+    <text x="65" y="235">10101010 001101</text>
+    <text x="65" y="255">TECHNOLOGY</text>
+    <text x="65" y="275">01001010 101010</text>
+    <text x="65" y="295">LEARNING...</text>
+    <text x="65" y="315">11001010 001101</text>
+    <text x="65" y="335">BUILDING IDEAS</text>
+    <text x="65" y="355">01010101 101010</text>
+    <text x="65" y="375">CREATE / EXPLORE</text>
+    <text x="65" y="395">10101010 010101</text>
+    <text x="65" y="415">01001001 110010</text>
+  </g>
+
+  <!-- Decorative circuit details -->
+  <g stroke="#C4B5FD" stroke-width="1.5" fill="none" opacity=".7">
+    <path d="M35 70 H85 V90 M335 100 H380 V130"/>
+    <path d="M30 430 H75 V450 M340 440 H390 V410"/>
+  </g>
+  <g fill="#38BDF8">
+    <circle cx="85" cy="90" r="3"/>
+    <circle cx="380" cy="130" r="3"/>
+    <circle cx="75" cy="450" r="3"/>
+    <circle cx="390" cy="410" r="3"/>
+  </g>
+
+  <text x="210" y="485" fill="#38BDF8" font-family="monospace" font-size="17" text-anchor="middle" letter-spacing="4">SHABIBA</text>
+  <text x="210" y="505" fill="#C4B5FD" font-family="monospace" font-size="10" text-anchor="middle" letter-spacing="2">DIGITAL IDENTITY</text>
+</svg>
+
