@@ -3,7 +3,7 @@
 <table>
 <tr>
 <td width="35%" align="center">
-<img src="./assets/code-portrait.svg" alt="Shabiba's digital portrait" width="100%" />
+<img src="./assets/shabiba-code-art.png" alt="Shabiba's digital portrait" width="100%" />
 </td>
 <td width="65%" valign="middle">
 <h2>Hi, I'm Shabiba!</h2>
