@@ -1,0 +1,54 @@
+<svg width="900" height="176" viewBox="0 0 900 176" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Undergraduate Thesis Highlight - Intelligent Sign Language Recognition and Braille Representation">
+  <defs>
+    <linearGradient id="cardBg" x1="0" y1="0" x2="900" y2="176" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#101827"/>
+      <stop offset="100%" stop-color="#16243A"/>
+    </linearGradient>
+    <linearGradient id="pipeGrad" x1="0" y1="0" x2="0" y2="176" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#C4B5FD"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="0.75" y="0.75" width="898.5" height="174.5" rx="12" fill="url(#cardBg)" stroke="#1E3A5F" stroke-width="1.5"/>
+  <rect x="0.75" y="0.75" width="6" height="174.5" rx="3" fill="url(#pipeGrad)"/>
+
+  <!-- Top label -->
+  <text x="28" y="34" fill="#38BDF8" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" letter-spacing="1">UNDERGRADUATE THESIS  ·  JUNE 2026  ·  BRAC UNIVERSITY</text>
+
+  <!-- Title -->
+  <text x="28" y="61" fill="#F8FAFC" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="19" font-weight="700">Intelligent Sign Language Recognition &amp; Braille Representation</text>
+
+  <!-- Supervisor -->
+  <text x="28" y="82" fill="#94A3B8" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5">Supervisor: Dr. Md. Ashraful Alam, BRAC University</text>
+
+  <!-- Metric Pills (top right) -->
+  <g>
+    <rect x="652" y="24" width="108" height="46" rx="8" fill="#1E3A5F" stroke="#38BDF8" stroke-width="1" stroke-opacity="0.75"/>
+    <text x="706" y="46" text-anchor="middle" fill="#38BDF8" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="17" font-weight="800">91.27%</text>
+    <text x="706" y="62" text-anchor="middle" fill="#E2E8F0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="600">ACCURACY</text>
+
+    <rect x="770" y="24" width="108" height="46" rx="8" fill="#1E3A5F" stroke="#C4B5FD" stroke-width="1" stroke-opacity="0.75"/>
+    <text x="824" y="46" text-anchor="middle" fill="#C4B5FD" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="17" font-weight="800">0.9125</text>
+    <text x="824" y="62" text-anchor="middle" fill="#E2E8F0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="600">MACRO F1</text>
+  </g>
+
+  <!-- Architecture Pipeline Boxes -->
+  <g font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+    <rect x="28" y="102" width="256" height="50" rx="8" fill="#1E3A5F" fill-opacity="0.55" stroke="#1E3A5F" stroke-width="1.2"/>
+    <text x="156" y="123" text-anchor="middle" fill="#F8FAFC" font-size="12.5" font-weight="700">Multimodal Feature Extraction</text>
+    <text x="156" y="141" text-anchor="middle" fill="#C4B5FD" font-size="11">EfficientNet-B0  ·  ViT  ·  GCN</text>
+
+    <path d="M294 127H322M316 121L322 127L316 133" stroke="#38BDF8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+
+    <rect x="332" y="102" width="250" height="50" rx="8" fill="#1E3A5F" fill-opacity="0.55" stroke="#1E3A5F" stroke-width="1.2"/>
+    <text x="457" y="123" text-anchor="middle" fill="#F8FAFC" font-size="12.5" font-weight="700">Cross-Modal Attention Fusion</text>
+    <text x="457" y="141" text-anchor="middle" fill="#38BDF8" font-size="11">Joint Spatial, Visual &amp; Graph Signals</text>
+
+    <path d="M592 127H620M614 121L620 127L614 133" stroke="#C4B5FD" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+
+    <rect x="630" y="102" width="248" height="50" rx="8" fill="#1E3A5F" fill-opacity="0.55" stroke="#1E3A5F" stroke-width="1.2"/>
+    <text x="754" y="123" text-anchor="middle" fill="#F8FAFC" font-size="12.5" font-weight="700">Accessible Output</text>
+    <text x="754" y="141" text-anchor="middle" fill="#C4B5FD" font-size="11">Bangladeshi Braille Unicode Generation</text>
+  </g>
+</svg>
