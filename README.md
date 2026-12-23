@@ -1,5 +1,29 @@
 <div align="center">
-  <img src="./assets/header.svg" alt="Shabiba Binta Shahadat - GitHub Profile Header" width="100%" />
+  
+<table>
+<tr>
+<td width="35%" align="center">
+<pre>
+       .-""""-.
+     .'        '.
+    /   .----.   \
+   |   /      \   |
+   |  |  .--.  |  |
+   |  |  |  |  |  |
+    \  \ '--' /  /
+     '._    _.'
+       /|  |\
+      / |  | \
+     /__|__|__\
+</pre>
+</td>
+<td width="65%" valign="middle">
+<h2>Hi, I'm Shabiba!</h2>
+<p>CSE Graduate · BRAC University</p>
+<p>Interested in technology, research and intelligent solutions.</p>
+</td>
+</tr>
+</table>
 
   <br />
 
