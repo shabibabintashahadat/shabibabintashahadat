@@ -33,7 +33,7 @@
 
 ## About Me
 
-Computer Science and Engineering graduate from **BRAC University** (`2026`, CGPA **3.31/4.00**) with a strong foundation in programming, artificial intelligence, machine learning, and data analysis. Experienced in academic research, analytical problem-solving, and building practical software systems — eager to contribute to reliable, impactful technology solutions across **Corporate IT, Banking, FinTech, Data Analysis, AI/ML, and Computer Vision**.
+Computer Science and Engineering graduate from **BRAC University** with a strong foundation in programming, artificial intelligence, machine learning, and data analysis. Experienced in academic research, analytical problem-solving, and building practical software systems — eager to contribute to reliable, impactful technology solutions across **Corporate IT, Banking, FinTech, Data Analysis, AI/ML, and Computer Vision**.
 
 - **Location:** Dhaka, Bangladesh
 - **Career Interests:** Corporate IT · Banking & FinTech · Data Analysis · AI / ML · Computer Vision
